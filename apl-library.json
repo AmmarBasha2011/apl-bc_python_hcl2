@@ -1,0 +1,20 @@
+{
+  "name": "bc_python_hcl2",
+  "package": "bc-python-hcl2",
+  "version": "1.0.0",
+  "title": "مكتبة bc_python_hcl2 — مكتبة hcl2 للغة APL للغة APL",
+  "description": "مكتبة hcl2 للغة APL. كلمات عربية للغة APL تلف حزمة hcl2.",
+  "entry": "bc_python_hcl2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bc-python-hcl2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bc_python_hcl2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bc_python_hcl2"
+}
